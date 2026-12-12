@@ -43,16 +43,6 @@
 
 ---
 
-### Activity Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Gok-tug&theme=github-dark&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9)](https://github.com/Gok-tug)
-
-</div>
-
----
-
 <div align="center">
 
 *Building the decentralized future, one commit at a time*
